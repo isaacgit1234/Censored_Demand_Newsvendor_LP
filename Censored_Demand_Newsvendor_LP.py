@@ -3,7 +3,7 @@ from scipy.optimize import linprog
 
 #q is the quantity produced, S is the sold quantity
 def profit(q, demand):
-    S = min(demand, q)  # sold quantity cannot exceed produced quantity
+    S = np.minimum(demand, q)  # sold quantity cannot exceed produced quantity
     return 5*S - 2*q - 2*(demand - S)      # price 5, cost 2, unmet demand penalty 2
 
 if __name__ == "__main__":
