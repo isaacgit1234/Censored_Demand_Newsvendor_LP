@@ -42,3 +42,8 @@ if __name__ == "__main__":
     demand, sales = simulate(n=N, true_mean=60, q_hist=Q_HIST, seed=42)
     A_eq, b_eq = build_constraints(sales)
     print(*robust_quantity(A_eq, b_eq))  # best quantity and its worst-case profit
+
+    res = worst_case(77, A_eq, b_eq)
+    print(res.fun)                             # worst-case profit at q = 77
+    print(res.eqlin.marginals[:5])             # duals for demand = 0..4
+    print(res.eqlin.marginals[Q_HIST])         # dual of the sold-out-share row
