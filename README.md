@@ -35,7 +35,7 @@ The robust quantity is not better under the true demand: it gives up about 13 un
 - The observed frequencies are treated as exact equalities, even though n = 1000 days. There is no sampling error, and demand levels never observed below 60 get probability 0.
 - Poisson demand is a clean textbook shape. Real demand is usually more spread out.
 - Days are treated as independent and identically distributed, with one fixed stock level. A day with demand exactly 60 is treated as censored.
-- The LP's dual values are shadow prices of the data constraints. Each frequency row's dual equals the profit on that demand level, and the sold-out row's dual equals the lowest profit among demand levels at or above the production quantity of the past days. This shows that the guarantee depends mainly on where the unobserved sold-out days are placed.
+- The LP's dual values are shadow prices of the data constraints. Each frequency row's dual equals the profit on that demand level, and the sold-out row's dual equals the lowest profit among demand levels at or above the production quantity of the past days. This shows that the guarantee depends mainly on where the unobserved sold-out days are placed. At q = 77 the sold-out share's dual is 145, the profit at demand = D_MAX = 120.
 
 ## Run
 `pip install numpy scipy matplotlib`
